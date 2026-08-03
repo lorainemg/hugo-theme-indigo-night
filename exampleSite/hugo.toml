@@ -9,7 +9,12 @@ theme = "hugo-theme-indigo-night"
 [params]
   tagline = "Fullstack engineer building products end to end."
   location = "Springfield, USA"
+  # Path relative to static/ — the Download CV button stays hidden while it is empty.
   cvPath = ""
+  # Any CSS color oklch(from …) accepts; the deep/hover/violet accents derive from it.
+  accentColor = "#5eead4"
+  # The header wordmark; defaults to the lowercased first word of `title`.
+  logoText = "alexdoe"
   [params.hero]
     name = "Alex *Doe*"
     role = "Fullstack engineer."

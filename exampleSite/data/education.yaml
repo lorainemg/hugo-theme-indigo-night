@@ -1,7 +1,22 @@
 degree:
   title: BSc. Computer Science
   institution: Springfield University
-  location: Springfield, USA
   years: 2016-2020
   gpa: 3.9 / 4
   note: Placeholder degree entry for the example site.
+
+certifications:
+  - name: Professional Data Engineer
+    issuer: DataCamp
+    year: 2024
+    url: https://example.org/certs/data-engineer
+  # `url` may be omitted or left empty for an unlinked entry.
+  - name: Certified Kubernetes Application Developer
+    issuer: The Linux Foundation
+    year: 2023
+    url: ""
+
+publications:
+  - name: "Propagating Two-Line Elements on Commodity Hardware, Journal of Placeholder Results (2021)"
+    url: https://example.org/papers/tle-propagation
+  - name: "A Survey of Sample Data, Springfield Symposium (2019)"

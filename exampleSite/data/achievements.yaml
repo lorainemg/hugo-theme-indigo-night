@@ -1,2 +1,6 @@
+# `url` is optional; when set it links the achievement title.
 - title: Hackathon Winner
   event: Springfield DevFest 2023, satellite-tracking dashboard
+  url: https://example.org/devfest-2023
+- title: Speaker — Shipping Side Projects
+  event: Shelbyville Tech Meetup 2022

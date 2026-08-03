@@ -7,6 +7,7 @@
       "body",
       "button",
       "circle",
+      "code",
       "dd",
       "defs",
       "div",
@@ -35,6 +36,8 @@
       "section",
       "span",
       "stop",
+      "strong",
+      "style",
       "svg",
       "text",
       "title",
@@ -80,6 +83,7 @@
       "icon-btn",
       "inline-flex",
       "inset-y-0",
+      "italic",
       "items-baseline",
       "items-center",
       "journey",
@@ -189,13 +193,15 @@
       "filters",
       "grad",
       "home",
+      "how-it-works",
       "intro",
       "project-grid",
       "projects",
       "skills",
       "theme-toggle",
       "toc",
-      "toc-toggle"
+      "toc-toggle",
+      "what-it-demonstrates"
     ]
   }
 }

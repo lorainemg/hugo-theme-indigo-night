@@ -2,3 +2,6 @@ node_modules/
 public/
 resources/
 .hugo_build.lock
+
+# Written by Hugo on every build (build.buildStats); not a source file.
+hugo_stats.json

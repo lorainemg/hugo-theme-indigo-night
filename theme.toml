@@ -1,8 +1,8 @@
 name = "Indigo Night"
 license = "MIT"
-licenselink = "https://github.com/lorainemg/portfolio/blob/main/themes/indigo-night/LICENSE"
+licenselink = "https://github.com/lorainemg/hugo-theme-indigo-night/blob/main/LICENSE"
 description = "Dark indigo editor-theme portfolio for developers. Skills taxonomy links roles and projects."
-homepage = "https://github.com/lorainemg/portfolio"
+homepage = "https://github.com/lorainemg/hugo-theme-indigo-night"
 demosite = "https://lorainemg.github.io/"
 tags = ["portfolio", "personal", "dark", "light", "responsive", "tailwind", "taxonomy"]
 features = ["dark mode", "light mode", "skills taxonomy", "custom accent color", "i18n", "project filtering"]

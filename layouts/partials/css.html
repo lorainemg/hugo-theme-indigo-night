@@ -1,3 +1,9 @@
+{{- /* The unquoted attributes below (rel=stylesheet, a bare href=, crossorigin=anonymous)
+       are deliberate. templates.Defer writes its output after Hugo's HTML minifier has
+       run, so this markup never passes through the minifier — emitting it already
+       minified is what keeps it byte-identical to the rest of a minified page.
+       Re-quoting them would silently change production output. For the same reason
+       every action here (including this comment) must stay whitespace-trimmed. */ -}}
 {{- with resources.Get "css/main.css" -}}
   {{- $opts := dict "minify" (not hugo.IsDevelopment) -}}
   {{- with . | css.TailwindCSS $opts -}}

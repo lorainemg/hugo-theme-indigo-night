@@ -8,17 +8,8 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ "fonts/space-grotesk-v22-latin-700.woff2" | relURL }}">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ "fonts/inter-v20-latin-regular.woff2" | relURL }}">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ "fonts/jetbrains-mono-v24-latin-regular.woff2" | relURL }}">
-{{ with resources.Get "css/main.css" }}
-  {{ $opts := dict "minify" (not hugo.IsDevelopment) }}
-  {{ with . | css.TailwindCSS $opts }}
-    {{ if hugo.IsDevelopment }}
-      <link rel="stylesheet" href="{{ .RelPermalink }}">
-    {{ else }}
-      {{ with . | fingerprint }}
-        <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
-      {{ end }}
-    {{ end }}
-  {{ end }}
+{{ with (templates.Defer (dict "key" "global")) }}
+  {{ partial "css.html" . }}
 {{ end }}
 {{ with site.Params.accentColor }}
 {{ $c := . | safeCSS }}

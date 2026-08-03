@@ -1,0 +1,44 @@
+baseURL = "https://example.org/"
+locale = "en-us"
+title = "Alex Doe"
+theme = "hugo-theme-indigo-night"
+
+[taxonomies]
+  skill = "skills"
+
+[params]
+  tagline = "Fullstack engineer building products end to end."
+  location = "Springfield, USA"
+  cvPath = ""
+  [params.hero]
+    name = "Alex *Doe*"
+    role = "Fullstack engineer."
+    focus = "Interfaces, APIs, data pipelines"
+    openTo = "Fullstack and platform roles"
+    intro = "I like owning a product all the way down: the pipeline, the API, the interface, and the model in the middle. This example site shows every section the Indigo Night theme renders."
+  [params.social]
+    github = "https://github.com/example"
+    linkedin = "https://www.linkedin.com/in/example"
+    email = "alex@example.org"
+
+[build]
+  [build.buildStats]
+    enable = true
+  [[build.cachebusters]]
+    source = 'assets/notwatching/hugo_stats\.json'
+    target = 'css'
+
+[outputs]
+  home = ["html"]
+  section = ["html"]
+  taxonomy = ["html"]
+  term = ["html"]
+
+[module]
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    disableWatch = true
+    source = 'hugo_stats.json'
+    target = 'assets/notwatching/hugo_stats.json'

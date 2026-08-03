@@ -1,0 +1,8 @@
+- group: Languages
+  items: [Python, TypeScript, JavaScript]
+- group: Backend & Databases
+  items: [FastAPI, PostgreSQL, MySQL, Redis]
+- group: Frontend
+  items: [Vue, TailwindCSS]
+- group: DevOps & Cloud
+  items: [Docker, GitHub Actions]
